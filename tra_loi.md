@@ -9,6 +9,8 @@
 
 ## 2. Kết quả đo trên trình duyệt
 
+- Điều kiện đo: Chrome DevTools thẻ Network (bật **Disable cache**, lọc **Font**, bật giả lập mạng chậm ở mức **Slow 4G**), đo **2 lần** mỗi bản (cả 2 lần đều cho kết quả giống nhau).
+
 | Bản | Phông của `h1` / đoạn văn / câu thơ | Số tệp phông | CSS của Google tải trước hay sau `style.css` |
 |---|---|---|---|
 | `ban-link` | Merriweather (700) / Source Sans 3 (400) / Source Sans 3 (nghiêng giả) | 6 tệp (~153 KB) | Tải trước / song song với `style.css` |
